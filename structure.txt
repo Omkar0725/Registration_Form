@@ -1,0 +1,10 @@
+my-liquid-ether/
+├── src/
+│   ├── App.jsx         ← (we will paste the Liquid Ether code here)
+│   ├── main.jsx        ← (only 3 lines)
+│   ├── index.css       ← (beautiful styling)
+│   └── vite-env.d.ts
+├── index.html
+├── package.json
+└── vite.config.js
+
